@@ -6,8 +6,11 @@ import traceback
 from datetime import datetime
 
 # Configuration - keep in sync with the main script or centralize later
-TWILIO_ACCOUNT_SID = 'REDACTED'
-TWILIO_AUTH_TOKEN = 'REDACTED'
+import os
+
+# Load Twilio credentials from environment to avoid committing secrets.
+TWILIO_ACCOUNT_SID = os.getenv('TWILIO_ACCOUNT_SID', 'REDACTED')
+TWILIO_AUTH_TOKEN = os.getenv('TWILIO_AUTH_TOKEN', 'REDACTED')
 TWILIO_WHATSAPP_FROM = 'whatsapp:+1XXXXXXXXXX'
 DRIVER_WHATSAPP_NUMBER = 'whatsapp:+91XXXXXXXXX'
 WHATSAPP_COOLDOWN_SECONDS = 120
