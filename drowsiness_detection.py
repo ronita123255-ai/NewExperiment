@@ -3,10 +3,12 @@ import numpy as np
 import os
 import threading
 import time
+import argparse
 from datetime import datetime
 from collections import deque
 import platform
 import traceback
+
 
 # Optional libraries with graceful fallbacks
 try:
@@ -16,11 +18,13 @@ try:
 except:
     USE_TK = False
 
+
 try:
     import face_recognition
     USE_FACE_RECOG = True
 except:
     USE_FACE_RECOG = False
+
 
 try:
     import mediapipe as mp
@@ -29,6 +33,7 @@ try:
     mp_drawing = mp.solutions.drawing_utils
 except:
     USE_MEDIAPIPE = False
+
 
 try:
     if platform.system() == "Windows":
@@ -41,6 +46,7 @@ try:
 except:
     USE_USB_RELAY = False
 
+
 # WhatsApp Integration
 try:
     from twilio.rest import Client
@@ -50,19 +56,26 @@ except ImportError:
     USE_WHATSAPP = False
     print("❌ Twilio not installed. Install with: pip install twilio")
 
+
 # ==================== CONFIGURATION ====================
 CAMERA_INDEX = 0
 FRAME_WIDTH = 640
 FRAME_HEIGHT = 480
 
+
 # Detection thresholds
 EAR_THRESHOLD = 0.21
-MAR_THRESHOLD = 0.5
+MAR_THRESHOLD = 0.5  # Not used - we detect spikes instead
 HEAD_TILT_THRESHOLD = 20
 BLINK_FRAMES = 3
-DROWSINESS_FRAMES = 18  # Change to 5 for easier testing
+DROWSINESS_FRAMES = 18
 YAWN_FRAMES = 20
 PERCLOS_WINDOW = 180
+
+# YAWN SPIKE DETECTION - NEW
+MAR_SPIKE_THRESHOLD = 0.15  # Yawn = MAR increases by 0.15 from baseline
+MAR_BASELINE_FRAMES = 90  # Build baseline from last 90 frames (3 seconds)
+
 
 # Alert settings
 SOUND_FILE = '/home/abhijit/Downloads/mixkit-vintage-warning-alarm-990.wav'
@@ -70,23 +83,29 @@ LOG_FILE = 'drowsiness_log.txt'
 USB_PORT = 'COM3'
 USB_BAUD_RATE = 9600
 
+
 # WhatsApp Configuration
 import os
+
 
 # It's safer to load Twilio credentials from environment variables so secrets
 # are not stored in the repository. Set these in your shell or in a `.env`
 # file loaded by your runtime environment.
-TWILIO_ACCOUNT_SID = os.getenv('TWILIO_ACCOUNT_SID', 'REDACTED')
-TWILIO_AUTH_TOKEN = os.getenv('TWILIO_AUTH_TOKEN', 'REDACTED')
-TWILIO_WHATSAPP_FROM = 'whatsapp:+1XXXXXXXXXX'
-DRIVER_WHATSAPP_NUMBER = 'whatsapp:+91XXXXXXXXX'
+TWILIO_ACCOUNT_SID = os.getenv('TWILIO_ACCOUNT_SID', '')
+TWILIO_AUTH_TOKEN = os.getenv('TWILIO_AUTH_TOKEN', '')
+# Twilio sandbox 'from' number is fixed for most users but can be overridden via env
+TWILIO_WHATSAPP_FROM = os.getenv('TWILIO_WHATSAPP_FROM', 'whatsapp:+1XXXXXXXXXX')
+# Use environment variable for driver number; default set to the new number you provided
+DRIVER_WHATSAPP_NUMBER = os.getenv('DRIVER_WHATSAPP_NUMBER', 'whatsapp:+91XXXXXXXXX')
 WHATSAPP_COOLDOWN_SECONDS = 120
+
 
 # Debug mode
 DEBUG_MODE = True
 # Force attempts to send WhatsApp even if Twilio python package isn't installed.
 # If True the code will try the REST API directly using requests or urllib.
 FORCE_WHATSAPP_REST = True
+
 
 
 # ==================== WHATSAPP ALERT SYSTEM ====================
@@ -98,6 +117,7 @@ class WhatsAppAlertSystem:
         print("INITIALIZING WHATSAPP ALERT SYSTEM")
         print("="*70)
 
+
         # enabled indicates whether we should attempt sending.
         # Allow sending when either Twilio SDK is available or REST fallback is allowed.
         self.enabled = USE_WHATSAPP or FORCE_WHATSAPP_REST
@@ -105,15 +125,18 @@ class WhatsAppAlertSystem:
         self.last_alert_time = None
         self.cooldown_seconds = WHATSAPP_COOLDOWN_SECONDS
 
+
         if not self.enabled:
             print("❌ Twilio library not available and REST fallback disabled")
             print("   Install with: pip install twilio or enable FORCE_WHATSAPP_REST")
             print("="*70 + "\n")
             return
 
+
         print(f"📱 Account SID: {TWILIO_ACCOUNT_SID[:20]}...")
         print(f"📞 From: {TWILIO_WHATSAPP_FROM}")
         print(f"📞 To: {DRIVER_WHATSAPP_NUMBER}")
+
 
         try:
             print("\n🔄 Creating Twilio client...")
@@ -125,12 +148,14 @@ class WhatsAppAlertSystem:
                 self.client = None
                 print("⚠️ Twilio SDK not available; will use REST fallback if needed.")
 
+
             # NOTE: Don't run a blocking startup test here. In some environments
             # the interactive test (which asks for ENTER) can pause the program
             # or a failed sandbox join at startup will permanently disable alerts.
             # Instead, we initialize the client and allow sends to be attempted
             # at alert time. To run a manual test, call send_test_message().
             print("\nℹ️ Twilio client initialized. Skipping automatic startup test.")
+
 
         except Exception as e:
             print(f"\n❌ FAILED to initialize Twilio!")
@@ -142,6 +167,7 @@ class WhatsAppAlertSystem:
             print("\n🔧 Check your Account SID and Auth Token at:")
             print("   https://console.twilio.com")
             print("="*70 + "\n")
+
 
     def _rest_send_message(self, from_, to, body):
         """Send message using Twilio REST API directly (fallback).
@@ -236,6 +262,7 @@ class WhatsAppAlertSystem:
                 print("   ❓ UNKNOWN ERROR: Check traceback below for details.")
                 traceback.print_exc()
 
+
             # Do NOT permanently disable WhatsApp here; keep enabled flag as-is so
             # the system can attempt sends later and the operator can re-run
             # send_test_message manually after fixing credentials/sandbox.
@@ -283,18 +310,24 @@ class WhatsAppAlertSystem:
                 if session_duration is not None:
                     stats_text += f"- Session duration: {session_duration}\n"
 
-            alert_message = f"""🚨🚨🚨 *DRIVER IS SLEEPING* 🚨🚨🚨
+
+            alert_message = f"""🚨🚨🚨 *Baba Bachao!!! Driver ঘুমাচ্ছে* 🚨🚨🚨
+
 
 ⚠️ *CRITICAL ALERT* ⚠️
+
 
 🕐 *Time:* {current_time.strftime('%I:%M:%S %p')}
 👁️ *Eye Status (EAR):* {ear_value:.3f}
 📊 *Drowsiness Level (PERCLOS):* {perclos:.1f}%{stats_text}
 
-⛔ *IMMEDIATE ACTION REQUIRED!*
-The driver is showing signs of sleep. Check on them NOW and ensure they pull over safely.
 
-🚗 Stay Safe! 🚗"""
+⛔ *IMMEDIATE ACTION REQUIRED!*
+Driver কাকু কে গাড়ি থামাতে বলো...Chokhe mukhe ektu jol diye, কোথাও একটা দাঁড়িয়ে চা খেয়ে নিতে bolo...বাবা Nahole ami more jabo 😫😖😭😞 Baba আমাকে বাঁচাও please 🥺🥺🥺
+
+
+😫 Baba Tumi Kothay 😫"""
+
 
             print(f"   📤 Sending WhatsApp message...")
             # Prefer SDK if available, otherwise use REST fallback
@@ -322,8 +355,10 @@ The driver is showing signs of sleep. Check on them NOW and ensure they pull ove
                     except Exception:
                         pass
 
+
             # mark last alert time on success
             self.last_alert_time = current_time
+
 
             # write a short entry into the local log so operator can see send attempts
             try:
@@ -331,6 +366,7 @@ The driver is showing signs of sleep. Check on them NOW and ensure they pull ove
                     _lf.write(f"{datetime.now().isoformat(sep=' ', timespec='seconds')} - WhatsApp alert sent (EAR={ear_value:.3f}, PERCLOS={perclos:.1f}%, Events={total_events}, Yawns={total_yawns})\n")
             except Exception:
                 pass
+
 
             print("\n")
             return True
@@ -349,9 +385,11 @@ The driver is showing signs of sleep. Check on them NOW and ensure they pull ove
         try:
             summary = f"""📊 *Session Summary*
 
+
 Total Drowsiness Events: {total_events}
 Total Yawns Detected: {total_yawns}
 Session Duration: {session_duration}
+
 
 System has been shut down.
 Stay safe! 🚗"""
@@ -364,6 +402,7 @@ Stay safe! 🚗"""
             print(f"📱 Session summary sent: {message.sid}")
         except Exception as e:
             print(f"❌ Summary failed: {e}")
+
 
 
 # ==================== USB RELAY CONTROLLER ====================
@@ -404,6 +443,7 @@ class USBRelayController:
         if self.serial_conn:
             self.turn_off()
             self.serial_conn.close()
+
 
 
 # ==================== SOUND ALERT CONTROLLER ====================
@@ -453,6 +493,7 @@ class SoundAlertController:
                 break
 
 
+
 # ==================== CALCULATION FUNCTIONS ====================
 def eye_aspect_ratio(eye):
     A = np.linalg.norm(eye[1] - eye[5])
@@ -461,12 +502,14 @@ def eye_aspect_ratio(eye):
     ear = (A + B) / (2.0 * C + 1e-6)
     return ear
 
+
 def mouth_aspect_ratio(mouth):
     A = np.linalg.norm(mouth[2] - mouth[10])
     B = np.linalg.norm(mouth[4] - mouth[8])
     C = np.linalg.norm(mouth[0] - mouth[6])
     mar = (A + B) / (2.0 * C + 1e-6)
     return mar
+
 
 def calculate_head_pose(landmarks, frame_shape):
     h, w = frame_shape[:2]
@@ -496,6 +539,7 @@ def calculate_head_pose(landmarks, frame_shape):
     pitch, yaw, roll = euler_angles.flatten()[:3]
     return pitch, yaw, roll
 
+
 def calculate_perclos(eye_states, window_size=PERCLOS_WINDOW):
     if len(eye_states) < window_size:
         return 0.0
@@ -503,6 +547,7 @@ def calculate_perclos(eye_states, window_size=PERCLOS_WINDOW):
     closed_count = sum(1 for state in recent_states if state)
     perclos = (closed_count / window_size) * 100
     return perclos
+
 
 
 # ==================== MAIN DETECTION SYSTEM ====================
@@ -519,7 +564,8 @@ def show_alert_popup():
             root.destroy()
 
 
-def main():
+
+def main(headless=False):
     session_start = datetime.now()
     
     print("\n" + "="*70)
@@ -566,6 +612,10 @@ def main():
     alert_active = False
     eye_state_history = deque(maxlen=PERCLOS_WINDOW)
     
+    # YAWN DETECTION - Spike-based tracking
+    yawn_in_progress = False
+    mar_baseline_history = deque(maxlen=MAR_BASELINE_FRAMES)  # Track baseline MAR
+    
     total_drowsy_events = 0
     total_yawns = 0
     
@@ -575,6 +625,7 @@ def main():
     print("📹 Camera: Active")
     print("🎵 Sound Alerts: Active")
     print(f"📱 WhatsApp Alerts: {'✅ Active' if whatsapp_alert.enabled else '❌ Inactive'}")
+    print("🥱 Yawn Detection: Spike-based (adapts to your mouth)")
     print("\n💡 TIP: Close your eyes for 1-2 seconds to test")
     print("Press 'q' to quit\n")
     
@@ -637,7 +688,6 @@ def main():
                     
                     # DROWSINESS DETECTION
                     eyes_closed = ear_value < EAR_THRESHOLD
-                    is_yawning = mar_value > MAR_THRESHOLD
                     head_nodding = head_tilt > HEAD_TILT_THRESHOLD
                     
                     eye_state_history.append(eyes_closed)
@@ -673,10 +723,7 @@ def main():
                                 threading.Thread(target=show_alert_popup, daemon=True).start()
                                 
                                 # Send WhatsApp alert
-                                # compute session duration so far as H:MM:SS
                                 session_duration_str = str(datetime.now() - session_start).split('.')[0]
-                                # Force send so cooldown is ignored — this makes sure every
-                                # time the alarm rings an alert message is sent.
                                 threading.Thread(
                                     target=whatsapp_alert.send_drowsiness_alert,
                                     args=(ear_value, perclos, total_drowsy_events, total_yawns, session_duration_str, True),
@@ -713,17 +760,47 @@ def main():
                         status = "Awake"
                         color = (0, 255, 0)
                     
-                    # YAWN DETECTION
-                    if is_yawning:
-                        yawn_frame_count += 1
-                        if yawn_frame_count >= YAWN_FRAMES:
-                            status += " + YAWNING"
-                            color = (0, 140, 255)
-                            if yawn_frame_count == YAWN_FRAMES:
-                                total_yawns += 1
-                                print(f"🥱 Yawn #{total_yawns} detected | MAR: {mar_value:.3f}")
-                    else:
-                        yawn_frame_count = 0
+                    # ===== SPIKE-BASED YAWN DETECTION =====
+                    # Build baseline only when not yawning
+                    if not yawn_in_progress:
+                        mar_baseline_history.append(mar_value)
+                    
+                    # Once we have enough baseline data, detect yawns
+                    if len(mar_baseline_history) >= 30:
+                        # Calculate baseline (median of recent "normal" values)
+                        mar_baseline = np.median(list(mar_baseline_history))
+                        mar_spike = mar_value - mar_baseline
+                        
+                        # Yawn = MAR spikes significantly above baseline
+                        is_yawning_spike = mar_spike > MAR_SPIKE_THRESHOLD
+                        
+                        if is_yawning_spike:
+                            # Mouth opened significantly
+                            yawn_frame_count += 1
+                            
+                            if yawn_frame_count >= YAWN_FRAMES:
+                                status += " + YAWNING"
+                                color = (0, 140, 255)
+                                
+                                # Count yawn only once
+                                if not yawn_in_progress:
+                                    yawn_in_progress = True
+                                    total_yawns += 1
+                                    print(f"\n{'='*70}")
+                                    print(f"🥱 YAWN #{total_yawns} DETECTED!")
+                                    print(f"{'='*70}")
+                                    print(f"Baseline MAR: {mar_baseline:.3f}")
+                                    print(f"Current MAR: {mar_value:.3f}")
+                                    print(f"Spike: +{mar_spike:.3f}")
+                                    print(f"Duration: {yawn_frame_count} frames")
+                                    print(f"{'='*70}\n")
+                            else:
+                                status += " + YAWNING"
+                                color = (0, 140, 255)
+                        else:
+                            # Mouth closed or back to normal
+                            yawn_frame_count = 0
+                            yawn_in_progress = False
                     
                     # HEAD NODDING
                     if head_nodding and not eyes_closed:
@@ -756,10 +833,14 @@ def main():
                 cv2.putText(frame, "ALERT!", (w-135, 35),
                            cv2.FONT_HERSHEY_SIMPLEX, 0.8, (255, 255, 255), 2)
             
-            cv2.imshow("Driver Drowsiness Detection System", frame)
-            
-            if cv2.waitKey(1) & 0xFF == ord('q'):
-                break
+            if not headless:
+                cv2.imshow("Driver Drowsiness Detection System", frame)
+                if cv2.waitKey(1) & 0xFF == ord('q'):
+                    break
+            else:
+                # headless: don't block on GUI calls; allow external stop
+                if False:
+                    break
     
     except KeyboardInterrupt:
         print('\n[EXIT] Interrupted by user')
@@ -786,6 +867,19 @@ def main():
         print(f"   Duration: {session_duration}")
 
 
-if __name__ == "__main__":
-    main()
 
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--headless', action='store_true', help='Run without opening GUI windows')
+    args = parser.parse_args()
+    # Auto-detect headless if DISPLAY is not set in the environment
+    env_headless = False
+    try:
+        import os
+        if not os.environ.get('DISPLAY'):
+            env_headless = True
+    except Exception:
+        env_headless = True
+
+
+    main(headless=(args.headless or env_headless))
