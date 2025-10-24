@@ -71,8 +71,13 @@ USB_PORT = 'COM3'
 USB_BAUD_RATE = 9600
 
 # WhatsApp Configuration
-TWILIO_ACCOUNT_SID = 'REDACTED'
-TWILIO_AUTH_TOKEN = 'REDACTED'
+import os
+
+# It's safer to load Twilio credentials from environment variables so secrets
+# are not stored in the repository. Set these in your shell or in a `.env`
+# file loaded by your runtime environment.
+TWILIO_ACCOUNT_SID = os.getenv('TWILIO_ACCOUNT_SID', 'REDACTED')
+TWILIO_AUTH_TOKEN = os.getenv('TWILIO_AUTH_TOKEN', 'REDACTED')
 TWILIO_WHATSAPP_FROM = 'whatsapp:+1XXXXXXXXXX'
 DRIVER_WHATSAPP_NUMBER = 'whatsapp:+91XXXXXXXXX'
 WHATSAPP_COOLDOWN_SECONDS = 120
