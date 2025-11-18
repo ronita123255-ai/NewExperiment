@@ -13,3 +13,9 @@ __pycache__/
 *.log
 
 drowsiness_log.txt
+__pycache__/
+*.pyc
+.env
+git.txt
+working.text
+whatsapp_test.py
