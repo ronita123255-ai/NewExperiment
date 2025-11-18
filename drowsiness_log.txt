@@ -380,3 +380,521 @@
 2025-10-24 12:48:07 - WhatsApp alert sent (EAR=0.166, PERCLOS=0.0%, Events=3, Yawns=1)
 2025-10-24 12:48:11 - WhatsApp alert sent (EAR=0.083, PERCLOS=0.0%, Events=4, Yawns=1)
 2025-10-24 12:48:11 - Eyes closed for 3.74s, PERCLOS: 0.0%
+2025-10-24 15:40:17 - WhatsApp alert sent (EAR=0.100, PERCLOS=0.0%, Events=99, Yawns=5)
+2025-10-24 16:13:51 - Eyes closed for 2.80s, PERCLOS: 0.0%
+2025-10-24 16:18:10 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-24 16:18:13 - Eyes closed for 2.81s, PERCLOS: 0.0%
+2025-10-24 16:18:13 - WhatsApp alert sent (EAR=0.154, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-24 16:18:23 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-24 16:32:28 - Eyes closed for 1.20s, PERCLOS: 0.0%
+2025-10-24 16:32:30 - Eyes closed for 2.14s, PERCLOS: 0.0%
+2025-10-24 16:32:33 - Eyes closed for 2.81s, PERCLOS: 0.0%
+2025-10-24 16:32:34 - WhatsApp alert sent (EAR=0.111, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-24 16:32:40 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-24 16:32:42 - Eyes closed for 0.93s, PERCLOS: 0.0%
+2025-10-24 16:32:45 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-24 16:32:57 - Eyes closed for 0.80s, PERCLOS: 53.9%
+2025-10-24 16:32:59 - Eyes closed for 1.34s, PERCLOS: 51.7%
+2025-10-24 16:33:02 - Eyes closed for 1.07s, PERCLOS: 48.9%
+2025-10-25 13:35:55 - Eyes closed for 0.70s, PERCLOS: 0.0%
+2025-10-25 13:36:00 - Eyes closed for 3.06s, PERCLOS: 0.0%
+2025-10-25 13:36:03 - Eyes closed for 1.61s, PERCLOS: 0.0%
+2025-10-25 13:36:05 - Eyes closed for 1.34s, PERCLOS: 0.0%
+2025-10-25 13:36:12 - Eyes closed for 3.08s, PERCLOS: 0.0%
+2025-10-25 13:36:15 - Eyes closed for 0.56s, PERCLOS: 0.0%
+2025-10-25 13:36:21 - Eyes closed for 1.49s, PERCLOS: 49.4%
+2025-10-25 13:36:24 - Eyes closed for 0.75s, PERCLOS: 42.2%
+2025-10-25 13:36:39 - Eyes closed for 0.92s, PERCLOS: 20.0%
+2025-10-25 13:36:43 - Eyes closed for 1.76s, PERCLOS: 31.7%
+2025-10-25 13:36:53 - Eyes closed for 1.09s, PERCLOS: 32.2%
+2025-10-25 13:36:56 - Eyes closed for 0.92s, PERCLOS: 31.1%
+2025-10-25 13:36:59 - Eyes closed for 0.70s, PERCLOS: 28.9%
+2025-10-25 13:37:01 - Eyes closed for 1.07s, PERCLOS: 39.4%
+2025-10-25 13:37:04 - Eyes closed for 1.63s, PERCLOS: 49.4%
+2025-10-25 13:37:22 - Eyes closed for 0.70s, PERCLOS: 11.7%
+2025-10-25 13:37:24 - Eyes closed for 0.58s, PERCLOS: 12.8%
+2025-10-25 13:37:41 - Eyes closed for 0.82s, PERCLOS: 48.9%
+2025-10-25 13:37:42 - Eyes closed for 0.88s, PERCLOS: 52.2%
+2025-10-25 13:37:43 - Eyes closed for 0.53s, PERCLOS: 50.6%
+2025-10-25 13:44:53 - Eyes closed for 1.18s, PERCLOS: 0.0%
+2025-10-25 13:45:04 - Eyes closed for 1.34s, PERCLOS: 32.8%
+2025-10-25 13:45:07 - Eyes closed for 1.14s, PERCLOS: 46.1%
+2025-10-25 13:45:09 - Eyes closed for 0.81s, PERCLOS: 38.3%
+2025-10-25 13:45:13 - Eyes closed for 3.09s, PERCLOS: 64.4%
+2025-10-25 13:45:28 - Eyes closed for 1.41s, PERCLOS: 20.0%
+2025-10-25 13:45:33 - Eyes closed for 0.63s, PERCLOS: 27.8%
+2025-10-25 13:45:35 - Eyes closed for 0.64s, PERCLOS: 31.1%
+2025-10-25 13:45:37 - Eyes closed for 1.00s, PERCLOS: 40.6%
+2025-10-25 13:45:53 - Eyes closed for 0.59s, PERCLOS: 10.0%
+2025-10-25 13:46:01 - Eyes closed for 1.08s, PERCLOS: 20.0%
+2025-10-25 13:46:11 - Eyes closed for 0.88s, PERCLOS: 16.1%
+2025-10-25 13:46:15 - Eyes closed for 1.21s, PERCLOS: 35.0%
+2025-10-25 13:46:16 - Eyes closed for 0.70s, PERCLOS: 45.6%
+2025-10-25 13:46:27 - Eyes closed for 2.42s, PERCLOS: 45.0%
+2025-10-25 13:46:28 - Eyes closed for 0.52s, PERCLOS: 54.4%
+2025-10-25 13:46:31 - Eyes closed for 1.67s, PERCLOS: 88.3%
+2025-10-25 13:46:41 - Eyes closed for 1.04s, PERCLOS: 23.3%
+2025-10-25 13:46:42 - Eyes closed for 0.67s, PERCLOS: 34.4%
+2025-10-25 13:46:46 - Eyes closed for 0.60s, PERCLOS: 42.2%
+2025-10-25 13:46:53 - Eyes closed for 1.01s, PERCLOS: 21.1%
+2025-10-25 13:47:19 - Eyes closed for 0.70s, PERCLOS: 20.0%
+2025-10-25 13:47:20 - Eyes closed for 1.61s, PERCLOS: 36.1%
+2025-10-25 13:47:29 - Eyes closed for 0.96s, PERCLOS: 38.9%
+2025-10-25 13:47:40 - Eyes closed for 0.67s, PERCLOS: 13.3%
+2025-10-25 13:47:41 - Eyes closed for 0.88s, PERCLOS: 25.0%
+2025-10-25 13:53:25 - Eyes closed for 1.10s, PERCLOS: 0.0%
+2025-10-25 13:53:32 - Eyes closed for 4.24s, PERCLOS: 63.9%
+2025-10-25 13:53:43 - Eyes closed for 1.15s, PERCLOS: 21.7%
+2025-10-25 14:02:11 - Eyes closed for 1.98s, PERCLOS: 0.0%
+2025-10-25 14:02:41 - Eyes closed for 2.32s, PERCLOS: 0.0%
+2025-10-25 14:02:51 - Eyes closed for 2.31s, PERCLOS: 40.6%
+2025-10-25 14:03:02 - Eyes closed for 2.69s, PERCLOS: 57.2%
+2025-10-25 14:03:08 - Eyes closed for 0.80s, PERCLOS: 30.6%
+2025-10-25 14:03:10 - Eyes closed for 0.51s, PERCLOS: 22.2%
+2025-10-25 16:42:05 - Eyes closed for 1.20s, PERCLOS: 22.2%
+2025-10-25 16:42:07 - Eyes closed for 1.07s, PERCLOS: 24.4%
+2025-10-25 16:42:20 - Eyes closed for 6.95s, PERCLOS: 44.4%
+2025-10-25 16:42:40 - Eyes closed for 1.33s, PERCLOS: 0.0%
+2025-10-25 16:42:45 - Eyes closed for 4.41s, PERCLOS: 0.0%
+2025-10-25 16:42:53 - Eyes closed for 1.87s, PERCLOS: 0.0%
+2025-10-25 16:42:55 - Eyes closed for 1.67s, PERCLOS: 0.0%
+2025-10-25 16:42:57 - Eyes closed for 0.81s, PERCLOS: 0.0%
+2025-10-25 16:42:58 - Eyes closed for 0.66s, PERCLOS: 0.0%
+2025-10-25 16:43:01 - Eyes closed for 2.00s, PERCLOS: 0.0%
+2025-10-25 16:43:04 - Eyes closed for 2.14s, PERCLOS: 62.2%
+2025-10-25 16:43:07 - Eyes closed for 0.94s, PERCLOS: 55.0%
+2025-10-25 16:43:08 - Eyes closed for 0.66s, PERCLOS: 53.9%
+2025-10-25 16:43:11 - Eyes closed for 1.87s, PERCLOS: 57.2%
+2025-10-25 16:43:16 - Eyes closed for 4.41s, PERCLOS: 70.0%
+2025-10-25 16:43:18 - Eyes closed for 1.07s, PERCLOS: 68.3%
+2025-10-25 16:43:45 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-25 16:43:47 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-25 16:43:47 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-25 16:43:48 - Eyes closed for 0.80s, PERCLOS: 0.0%
+2025-10-25 16:43:50 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-25 16:43:51 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-25 16:43:53 - Eyes closed for 2.14s, PERCLOS: 0.0%
+2025-10-25 16:43:55 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-25 16:43:58 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-25 16:44:00 - Eyes closed for 1.60s, PERCLOS: 0.0%
+2025-10-25 16:44:01 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-25 16:44:04 - Eyes closed for 2.40s, PERCLOS: 0.0%
+2025-10-25 16:44:07 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-25 16:44:10 - Eyes closed for 1.07s, PERCLOS: 65.6%
+2025-10-25 16:44:13 - Eyes closed for 1.07s, PERCLOS: 64.4%
+2025-10-25 16:44:17 - Eyes closed for 3.48s, PERCLOS: 62.2%
+2025-10-25 16:44:18 - Eyes closed for 0.67s, PERCLOS: 63.9%
+2025-10-25 16:44:22 - Eyes closed for 3.61s, PERCLOS: 67.2%
+2025-10-25 16:44:25 - Eyes closed for 0.80s, PERCLOS: 63.9%
+2025-10-25 16:44:28 - Eyes closed for 0.53s, PERCLOS: 57.2%
+2025-10-25 16:44:34 - Eyes closed for 4.54s, PERCLOS: 65.6%
+2025-10-25 16:44:52 - Eyes closed for 1.87s, PERCLOS: 31.7%
+2025-10-25 16:44:59 - Eyes closed for 2.41s, PERCLOS: 21.7%
+2025-10-25 16:45:02 - Eyes closed for 2.40s, PERCLOS: 31.7%
+2025-10-25 16:45:05 - Eyes closed for 1.60s, PERCLOS: 37.8%
+2025-10-25 16:45:11 - Eyes closed for 3.74s, PERCLOS: 53.3%
+2025-10-25 16:45:36 - Eyes closed for 2.80s, PERCLOS: 0.0%
+2025-10-25 16:45:47 - Eyes closed for 2.94s, PERCLOS: 0.0%
+2025-10-25 16:45:55 - Eyes closed for 1.33s, PERCLOS: 0.0%
+2025-10-25 16:46:00 - Eyes closed for 2.67s, PERCLOS: 37.2%
+2025-10-25 16:46:02 - Eyes closed for 0.53s, PERCLOS: 35.6%
+2025-10-25 16:46:07 - Eyes closed for 2.67s, PERCLOS: 45.0%
+2025-10-25 16:46:13 - Eyes closed for 2.67s, PERCLOS: 44.4%
+2025-10-25 16:46:15 - Eyes closed for 0.67s, PERCLOS: 48.3%
+2025-10-25 16:46:17 - Eyes closed for 1.74s, PERCLOS: 55.6%
+2025-10-25 16:52:11 - Eyes closed for 2.94s, PERCLOS: 0.0%
+2025-10-25 16:52:24 - Eyes closed for 3.06s, PERCLOS: 0.0%
+2025-10-25 16:52:32 - Eyes closed for 0.67s, PERCLOS: 35.6%
+2025-10-25 16:52:39 - Eyes closed for 3.07s, PERCLOS: 37.2%
+2025-10-25 16:52:52 - Eyes closed for 1.60s, PERCLOS: 28.3%
+2025-10-25 16:52:55 - Eyes closed for 1.47s, PERCLOS: 33.9%
+2025-10-25 16:52:59 - Eyes closed for 0.67s, PERCLOS: 34.4%
+2025-10-25 16:53:00 - Eyes closed for 1.34s, PERCLOS: 37.2%
+2025-10-25 16:53:02 - Eyes closed for 1.07s, PERCLOS: 38.3%
+2025-10-25 16:53:07 - Eyes closed for 0.54s, PERCLOS: 31.1%
+2025-10-25 16:53:13 - Eyes closed for 0.80s, PERCLOS: 36.7%
+2025-10-25 16:53:14 - Eyes closed for 0.80s, PERCLOS: 40.0%
+2025-10-25 16:53:26 - Eyes closed for 1.07s, PERCLOS: 22.8%
+2025-10-25 16:53:33 - Eyes closed for 0.53s, PERCLOS: 27.8%
+2025-10-25 16:53:50 - Eyes closed for 2.94s, PERCLOS: 26.7%
+2025-10-25 16:53:54 - Eyes closed for 0.53s, PERCLOS: 25.0%
+2025-10-25 16:53:55 - Eyes closed for 0.54s, PERCLOS: 26.1%
+2025-10-25 16:54:24 - Eyes closed for 2.14s, PERCLOS: 0.0%
+2025-10-25 16:54:27 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-25 16:54:30 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-25 16:54:33 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-25 16:54:34 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-25 16:54:39 - Eyes closed for 2.54s, PERCLOS: 0.0%
+2025-10-25 16:54:57 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-25 16:54:58 - Eyes closed for 1.20s, PERCLOS: 0.0%
+2025-10-25 16:55:00 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-25 16:55:04 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-25 16:55:07 - Eyes closed for 1.87s, PERCLOS: 0.0%
+2025-10-25 16:55:14 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-25 16:55:16 - Eyes closed for 0.80s, PERCLOS: 0.0%
+2025-10-25 16:55:26 - Eyes closed for 1.34s, PERCLOS: 34.4%
+2025-10-25 16:55:29 - Eyes closed for 2.14s, PERCLOS: 34.4%
+2025-10-25 16:55:32 - Eyes closed for 1.60s, PERCLOS: 35.0%
+2025-10-25 16:55:35 - Eyes closed for 1.47s, PERCLOS: 38.3%
+2025-10-25 16:55:38 - Eyes closed for 1.34s, PERCLOS: 41.7%
+2025-10-26 09:18:07 - Eyes closed for 1.50s, PERCLOS: 0.0%
+2025-10-26 09:18:11 - Eyes closed for 0.55s, PERCLOS: 0.0%
+2025-10-26 09:20:36 - Eyes closed for 1.23s, PERCLOS: 0.0%
+2025-10-26 09:20:38 - Eyes closed for 0.58s, PERCLOS: 0.0%
+2025-10-26 09:20:42 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-26 09:20:47 - Eyes closed for 3.11s, PERCLOS: 50.6%
+2025-10-26 09:20:52 - Eyes closed for 2.04s, PERCLOS: 57.2%
+2025-10-26 09:29:45 - WhatsApp alert sent (EAR=0.100, PERCLOS=85.0%, Events=1, Yawns=0)
+2025-10-26 10:12:16 - WhatsApp alert sent (EAR=0.100, PERCLOS=85.0%, Events=1, Yawns=0)
+2025-10-26 10:14:02 - Eyes closed for 1.59s, PERCLOS: 0.0%
+2025-10-26 10:14:03 - WhatsApp alert sent (EAR=0.147, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-26 10:14:04 - Eyes closed for 0.60s, PERCLOS: 0.0%
+2025-10-26 10:14:09 - Eyes closed for 1.01s, PERCLOS: 73.3%
+2025-10-26 10:14:09 - WhatsApp alert sent (EAR=0.185, PERCLOS=73.9%, Events=2, Yawns=1)
+2025-10-26 10:27:02 - Eyes closed for 1.66s, PERCLOS: 0.0%
+2025-10-26 10:27:03 - WhatsApp alert sent (EAR=0.139, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-26 10:27:11 - Eyes closed for 1.17s, PERCLOS: 0.0%
+2025-10-26 10:27:15 - Eyes closed for 2.42s, PERCLOS: 41.7%
+2025-10-26 10:27:16 - WhatsApp alert sent (EAR=0.097, PERCLOS=39.4%, Events=2, Yawns=0)
+2025-10-26 10:27:21 - Eyes closed for 1.51s, PERCLOS: 43.3%
+2025-10-26 10:27:22 - WhatsApp alert sent (EAR=0.192, PERCLOS=43.3%, Events=3, Yawns=0)
+2025-10-26 10:28:05 - Eyes closed for 1.54s, PERCLOS: 17.8%
+2025-10-26 10:28:06 - WhatsApp alert sent (EAR=0.113, PERCLOS=15.0%, Events=4, Yawns=0)
+2025-10-26 10:28:09 - WhatsApp alert sent (EAR=0.081, PERCLOS=29.4%, Events=5, Yawns=0)
+2025-10-26 10:28:21 - Eyes closed for 13.72s, PERCLOS: 99.4%
+2025-10-26 10:28:34 - WhatsApp alert sent (EAR=0.094, PERCLOS=11.7%, Events=6, Yawns=0)
+2025-10-26 10:28:36 - Eyes closed for 3.92s, PERCLOS: 43.9%
+2025-10-26 10:37:31 - Eyes closed for 1.67s, PERCLOS: 21.1%
+2025-10-26 10:37:32 - WhatsApp alert sent (EAR=0.157, PERCLOS=18.9%, Events=1, Yawns=0)
+2025-10-26 10:52:26 - Eyes closed for 0.79s, PERCLOS: 0.0%
+2025-10-26 10:52:37 - Eyes closed for 1.75s, PERCLOS: 0.0%
+2025-10-26 10:52:42 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-26 10:52:58 - Eyes closed for 0.67s, PERCLOS: 15.0%
+2025-10-26 10:53:06 - Eyes closed for 0.53s, PERCLOS: 20.6%
+2025-10-26 10:53:08 - Eyes closed for 0.53s, PERCLOS: 23.3%
+2025-10-26 10:53:26 - Eyes closed for 0.67s, PERCLOS: 26.7%
+2025-10-26 10:53:28 - Eyes closed for 0.80s, PERCLOS: 27.8%
+2025-10-26 10:53:28 - Eyes closed for 0.54s, PERCLOS: 28.3%
+2025-10-26 10:53:30 - Eyes closed for 0.53s, PERCLOS: 28.3%
+2025-10-26 10:53:31 - Eyes closed for 0.54s, PERCLOS: 31.1%
+2025-10-26 10:53:32 - Eyes closed for 0.54s, PERCLOS: 34.4%
+2025-10-26 10:53:35 - Eyes closed for 0.67s, PERCLOS: 38.9%
+2025-10-26 10:53:37 - Eyes closed for 0.53s, PERCLOS: 38.9%
+2025-10-26 10:53:39 - Eyes closed for 0.67s, PERCLOS: 39.4%
+2025-10-26 10:53:41 - Eyes closed for 1.07s, PERCLOS: 42.8%
+2025-10-26 10:53:54 - Eyes closed for 0.54s, PERCLOS: 45.6%
+2025-10-26 10:53:59 - Eyes closed for 3.08s, PERCLOS: 50.6%
+2025-10-26 10:54:01 - Eyes closed for 0.80s, PERCLOS: 51.7%
+2025-10-26 10:54:02 - Eyes closed for 1.06s, PERCLOS: 50.6%
+2025-10-26 10:54:05 - Eyes closed for 1.74s, PERCLOS: 52.2%
+2025-10-26 10:54:09 - Eyes closed for 4.41s, PERCLOS: 60.0%
+2025-10-26 10:54:12 - Eyes closed for 0.54s, PERCLOS: 56.7%
+2025-10-26 10:54:13 - WhatsApp alert sent (EAR=0.175, PERCLOS=56.1%, Events=1, Yawns=1)
+2025-10-26 10:54:17 - Eyes closed for 2.27s, PERCLOS: 57.2%
+2025-10-26 10:55:02 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-26 10:55:08 - WhatsApp alert sent (EAR=0.095, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-26 10:55:10 - Eyes closed for 6.55s, PERCLOS: 0.0%
+2025-10-26 10:55:18 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-26 10:55:31 - Eyes closed for 0.53s, PERCLOS: 22.8%
+2025-10-26 10:55:35 - Eyes closed for 1.87s, PERCLOS: 20.6%
+2025-10-26 10:55:37 - Eyes closed for 0.80s, PERCLOS: 25.0%
+2025-10-26 10:55:41 - Eyes closed for 3.48s, PERCLOS: 32.2%
+2025-10-26 10:55:43 - WhatsApp alert sent (EAR=0.077, PERCLOS=32.8%, Events=2, Yawns=1)
+2025-10-26 10:55:43 - Eyes closed for 0.94s, PERCLOS: 35.0%
+2025-10-26 10:55:46 - Eyes closed for 0.80s, PERCLOS: 40.0%
+2025-10-26 11:05:09 - Eyes closed for 2.30s, PERCLOS: 0.0%
+2025-10-26 11:05:10 - WhatsApp alert sent (EAR=0.081, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-26 11:05:14 - Eyes closed for 1.41s, PERCLOS: 0.0%
+2025-10-26 11:05:21 - Eyes closed for 1.70s, PERCLOS: 0.0%
+2025-10-26 11:05:23 - Eyes closed for 1.60s, PERCLOS: 0.0%
+2025-10-26 11:05:25 - Eyes closed for 1.01s, PERCLOS: 52.2%
+2025-10-26 11:05:27 - Eyes closed for 1.01s, PERCLOS: 49.4%
+2025-10-26 11:05:29 - Eyes closed for 1.70s, PERCLOS: 54.4%
+2025-10-26 11:05:34 - Eyes closed for 0.50s, PERCLOS: 51.7%
+2025-10-26 11:06:11 - Eyes closed for 2.40s, PERCLOS: 0.0%
+2025-10-26 11:06:12 - WhatsApp alert sent (EAR=0.063, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-26 11:06:13 - WhatsApp alert sent (EAR=0.085, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-26 11:06:13 - Eyes closed for 2.31s, PERCLOS: 0.0%
+2025-10-26 11:06:15 - Eyes closed for 0.86s, PERCLOS: 0.0%
+2025-10-27 16:44:13 - Eyes closed for 1.26s, PERCLOS: 0.0%
+2025-10-27 16:44:16 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-27 16:44:19 - Eyes closed for 1.74s, PERCLOS: 0.0%
+2025-10-27 16:44:20 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-27 16:44:23 - Eyes closed for 2.00s, PERCLOS: 0.0%
+2025-10-27 16:44:26 - Eyes closed for 2.14s, PERCLOS: 0.0%
+2025-10-27 16:44:31 - Eyes closed for 2.80s, PERCLOS: 0.0%
+2025-10-27 16:44:32 - WhatsApp alert sent (EAR=0.152, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-27 16:44:34 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-27 16:44:34 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-27 16:44:35 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-27 16:44:38 - Eyes closed for 2.27s, PERCLOS: 62.8%
+2025-10-27 16:44:41 - Eyes closed for 2.94s, PERCLOS: 71.7%
+2025-10-27 16:44:44 - WhatsApp alert sent (EAR=0.180, PERCLOS=69.4%, Events=2, Yawns=0)
+2025-10-27 16:44:47 - WhatsApp alert sent (EAR=0.166, PERCLOS=62.8%, Events=3, Yawns=0)
+2025-10-27 16:44:49 - Eyes closed for 4.28s, PERCLOS: 64.4%
+2025-10-27 16:44:51 - Eyes closed for 0.54s, PERCLOS: 62.8%
+2025-10-27 16:44:55 - Eyes closed for 0.53s, PERCLOS: 54.4%
+2025-10-27 16:44:58 - WhatsApp alert sent (EAR=0.186, PERCLOS=61.7%, Events=4, Yawns=2)
+2025-10-27 16:44:58 - Eyes closed for 2.94s, PERCLOS: 61.7%
+2025-10-27 16:45:12 - Eyes closed for 0.80s, PERCLOS: 26.7%
+2025-10-27 16:45:15 - Eyes closed for 2.00s, PERCLOS: 27.2%
+2025-10-27 16:45:21 - WhatsApp alert sent (EAR=0.174, PERCLOS=33.3%, Events=5, Yawns=5)
+2025-10-27 16:45:21 - Eyes closed for 2.81s, PERCLOS: 32.8%
+2025-10-27 16:45:45 - Eyes closed for 2.81s, PERCLOS: 25.6%
+2025-10-27 16:45:46 - WhatsApp alert sent (EAR=0.161, PERCLOS=25.6%, Events=6, Yawns=5)
+2025-10-27 16:49:46 - Eyes closed for 2.80s, PERCLOS: 0.0%
+2025-10-27 16:49:47 - WhatsApp alert sent (EAR=0.084, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-27 16:49:54 - WhatsApp alert sent (EAR=0.094, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-27 16:49:56 - Eyes closed for 4.28s, PERCLOS: 0.0%
+2025-10-27 16:49:57 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-27 16:50:00 - WhatsApp alert sent (EAR=0.090, PERCLOS=0.0%, Events=3, Yawns=0)
+2025-10-27 16:50:01 - Eyes closed for 2.90s, PERCLOS: 0.0%
+2025-10-27 16:50:32 - Eyes closed for 1.07s, PERCLOS: 15.0%
+2025-10-27 16:50:37 - WhatsApp alert sent (EAR=0.144, PERCLOS=24.4%, Events=4, Yawns=0)
+2025-10-27 16:50:37 - Eyes closed for 2.40s, PERCLOS: 26.1%
+2025-10-27 16:50:42 - Eyes closed for 0.54s, PERCLOS: 27.2%
+2025-10-27 16:50:45 - WhatsApp alert sent (EAR=0.169, PERCLOS=35.0%, Events=5, Yawns=1)
+2025-10-27 16:50:46 - Eyes closed for 3.21s, PERCLOS: 39.4%
+2025-10-28 09:33:26 - Eyes closed for 1.36s, PERCLOS: 0.0%
+2025-10-28 09:33:29 - WhatsApp alert sent (EAR=0.132, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-28 09:33:36 - WhatsApp alert sent (EAR=0.117, PERCLOS=20.0%, Events=2, Yawns=4)
+2025-10-28 09:33:36 - Eyes closed for 1.81s, PERCLOS: 31.7%
+2025-10-28 09:33:41 - WhatsApp alert sent (EAR=0.117, PERCLOS=38.3%, Events=3, Yawns=4)
+2025-10-28 09:33:41 - Eyes closed for 1.41s, PERCLOS: 45.6%
+2025-10-28 09:33:56 - WhatsApp alert sent (EAR=0.179, PERCLOS=14.4%, Events=4, Yawns=4)
+2025-10-28 09:33:57 - Eyes closed for 1.76s, PERCLOS: 28.9%
+2025-10-28 09:33:58 - Eyes closed for 0.58s, PERCLOS: 28.3%
+2025-10-28 09:34:06 - WhatsApp alert sent (EAR=0.196, PERCLOS=26.1%, Events=5, Yawns=4)
+2025-10-28 09:34:35 - WhatsApp alert sent (EAR=0.157, PERCLOS=22.2%, Events=6, Yawns=4)
+2025-10-28 09:34:35 - Eyes closed for 1.30s, PERCLOS: 26.7%
+2025-10-28 09:34:43 - Eyes closed for 0.50s, PERCLOS: 11.7%
+2025-10-28 09:34:44 - WhatsApp alert sent (EAR=0.156, PERCLOS=20.0%, Events=7, Yawns=4)
+2025-10-28 09:34:44 - Eyes closed for 1.26s, PERCLOS: 28.3%
+2025-10-28 09:34:51 - WhatsApp alert sent (EAR=0.183, PERCLOS=48.9%, Events=8, Yawns=4)
+2025-10-28 09:34:52 - Eyes closed for 2.89s, PERCLOS: 66.7%
+2025-10-28 09:34:57 - Eyes closed for 1.38s, PERCLOS: 55.6%
+2025-10-28 09:35:46 - Eyes closed for 0.58s, PERCLOS: 53.3%
+2025-10-28 09:35:49 - WhatsApp alert sent (EAR=0.179, PERCLOS=53.3%, Events=1, Yawns=0)
+2025-10-28 09:35:50 - WhatsApp alert sent (EAR=0.129, PERCLOS=48.3%, Events=2, Yawns=0)
+2025-10-28 09:35:51 - Eyes closed for 1.75s, PERCLOS: 52.2%
+2025-10-28 09:36:01 - Eyes closed for 0.67s, PERCLOS: 33.3%
+2025-10-28 09:36:02 - WhatsApp alert sent (EAR=0.171, PERCLOS=30.6%, Events=3, Yawns=0)
+2025-10-28 09:36:45 - Eyes closed for 1.14s, PERCLOS: 31.7%
+2025-10-28 09:36:45 - WhatsApp alert sent (EAR=0.189, PERCLOS=21.1%, Events=4, Yawns=14)
+2025-10-28 09:37:10 - Eyes closed for 1.31s, PERCLOS: 34.4%
+2025-10-28 09:37:10 - WhatsApp alert sent (EAR=0.189, PERCLOS=21.7%, Events=5, Yawns=14)
+2025-10-28 09:53:17 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-28 11:02:21 - Eyes closed for 2.14s, PERCLOS: 17.2%
+2025-10-28 11:02:22 - WhatsApp alert sent (EAR=0.106, PERCLOS=15.6%, Events=1, Yawns=0)
+2025-10-28 11:02:23 - Eyes closed for 0.70s, PERCLOS: 17.2%
+2025-10-28 11:02:42 - Eyes closed for 0.56s, PERCLOS: 1.1%
+2025-10-28 11:02:45 - Eyes closed for 1.14s, PERCLOS: 2.2%
+2025-10-28 11:02:48 - Eyes closed for 1.14s, PERCLOS: 26.7%
+2025-10-28 11:02:49 - WhatsApp alert sent (EAR=0.087, PERCLOS=16.1%, Events=2, Yawns=1)
+2025-10-28 11:02:55 - Eyes closed for 0.85s, PERCLOS: 26.1%
+2025-10-28 11:02:57 - WhatsApp alert sent (EAR=0.180, PERCLOS=16.7%, Events=3, Yawns=2)
+2025-10-28 11:02:58 - Eyes closed for 1.28s, PERCLOS: 29.4%
+2025-10-28 11:03:01 - Eyes closed for 0.91s, PERCLOS: 43.3%
+2025-10-28 11:03:02 - WhatsApp alert sent (EAR=0.169, PERCLOS=37.2%, Events=4, Yawns=2)
+2025-10-28 11:03:02 - Eyes closed for 0.80s, PERCLOS: 55.0%
+2025-10-28 11:03:02 - WhatsApp alert sent (EAR=0.169, PERCLOS=51.1%, Events=5, Yawns=2)
+2025-10-28 11:03:12 - Eyes closed for 1.01s, PERCLOS: 17.8%
+2025-10-28 11:03:12 - WhatsApp alert sent (EAR=0.165, PERCLOS=12.2%, Events=6, Yawns=2)
+2025-10-28 21:17:31 - Eyes closed for 2.54s, PERCLOS: 0.0%
+2025-10-28 21:17:33 - WhatsApp alert sent (EAR=0.100, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-28 21:17:39 - Eyes closed for 1.87s, PERCLOS: 0.0%
+2025-10-28 21:17:41 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-28 21:17:44 - Eyes closed for 2.54s, PERCLOS: 0.0%
+2025-10-28 21:17:45 - WhatsApp alert sent (EAR=0.149, PERCLOS=0.0%, Events=2, Yawns=2)
+2025-10-28 22:04:44 - Eyes closed for 2.40s, PERCLOS: 0.0%
+2025-10-28 22:04:45 - WhatsApp alert sent (EAR=0.131, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-28 22:04:56 - WhatsApp alert sent (EAR=0.100, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-28 22:04:56 - Eyes closed for 2.54s, PERCLOS: 0.0%
+2025-10-28 22:05:03 - Eyes closed for 2.68s, PERCLOS: 33.3%
+2025-10-28 22:05:03 - WhatsApp alert sent (EAR=0.101, PERCLOS=30.6%, Events=3, Yawns=0)
+2025-10-28 22:05:45 - Eyes closed for 0.94s, PERCLOS: 29.4%
+2025-10-28 22:05:47 - Eyes closed for 1.47s, PERCLOS: 35.0%
+2025-10-28 22:05:50 - Eyes closed for 2.67s, PERCLOS: 46.1%
+2025-10-28 22:05:51 - WhatsApp alert sent (EAR=0.159, PERCLOS=43.3%, Events=4, Yawns=0)
+2025-10-28 22:05:57 - WhatsApp alert sent (EAR=0.138, PERCLOS=43.3%, Events=5, Yawns=0)
+2025-10-28 22:05:58 - Eyes closed for 3.47s, PERCLOS: 48.9%
+2025-10-28 22:06:00 - Eyes closed for 2.14s, PERCLOS: 47.8%
+2025-10-28 22:06:01 - WhatsApp alert sent (EAR=0.143, PERCLOS=48.3%, Events=6, Yawns=0)
+2025-10-28 22:06:02 - Eyes closed for 1.60s, PERCLOS: 52.8%
+2025-10-28 23:24:14 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-28 23:24:19 - Eyes closed for 2.81s, PERCLOS: 0.0%
+2025-10-28 23:24:20 - WhatsApp alert sent (EAR=0.157, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-29 15:39:18 - Eyes closed for 2.40s, PERCLOS: 0.0%
+2025-10-29 15:39:19 - WhatsApp alert sent (EAR=0.191, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-29 15:49:46 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-29 15:49:48 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-29 15:49:50 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-29 15:49:51 - WhatsApp alert sent (EAR=0.187, PERCLOS=0.0%, Events=1, Yawns=1)
+2025-10-29 15:50:57 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-29 15:50:59 - Eyes closed for 1.20s, PERCLOS: 0.0%
+2025-10-29 15:51:03 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-29 16:17:29 - Eyes closed for 2.41s, PERCLOS: 10.6%
+2025-10-29 16:17:30 - WhatsApp alert sent (EAR=0.181, PERCLOS=8.9%, Events=1, Yawns=0)
+2025-10-29 16:21:36 - Eyes closed for 0.80s, PERCLOS: 4.4%
+2025-10-29 16:24:29 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-10-29 16:24:31 - Eyes closed for 1.07s, PERCLOS: 0.0%
+2025-10-29 16:30:33 - Eyes closed for 0.67s, PERCLOS: 0.0%
+2025-10-29 16:30:38 - Eyes closed for 2.54s, PERCLOS: 0.0%
+2025-10-30 10:36:17 - Eyes closed for 1.20s, PERCLOS: 0.0%
+2025-10-30 10:36:21 - Eyes closed for 2.93s, PERCLOS: 0.0%
+2025-10-30 10:36:22 - WhatsApp alert sent (EAR=0.100, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-30 10:36:31 - WhatsApp alert sent (EAR=0.116, PERCLOS=28.9%, Events=2, Yawns=1)
+2025-10-30 10:36:32 - Eyes closed for 3.88s, PERCLOS: 36.7%
+2025-10-30 10:36:37 - WhatsApp alert sent (EAR=0.102, PERCLOS=47.8%, Events=3, Yawns=2)
+2025-10-30 10:36:39 - Eyes closed for 5.08s, PERCLOS: 57.2%
+2025-10-30 10:36:42 - WhatsApp alert sent (EAR=0.189, PERCLOS=60.6%, Events=4, Yawns=2)
+2025-10-30 10:36:43 - Eyes closed for 3.74s, PERCLOS: 62.2%
+2025-10-30 10:36:45 - Eyes closed for 1.20s, PERCLOS: 60.6%
+2025-10-30 10:36:54 - Eyes closed for 2.14s, PERCLOS: 63.3%
+2025-10-30 10:36:54 - WhatsApp alert sent (EAR=0.187, PERCLOS=63.9%, Events=5, Yawns=4)
+2025-10-30 10:37:11 - Eyes closed for 0.54s, PERCLOS: 15.0%
+2025-10-30 10:37:12 - Eyes closed for 0.53s, PERCLOS: 17.2%
+2025-10-30 11:05:08 - Eyes closed for 2.67s, PERCLOS: 0.0%
+2025-10-30 11:05:10 - WhatsApp alert sent (EAR=0.166, PERCLOS=0.0%, Events=1, Yawns=1)
+2025-10-30 11:05:12 - Eyes closed for 1.47s, PERCLOS: 0.0%
+2025-10-30 11:05:13 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-30 11:05:16 - WhatsApp alert sent (EAR=0.135, PERCLOS=0.0%, Events=2, Yawns=3)
+2025-10-30 11:05:18 - Eyes closed for 4.15s, PERCLOS: 0.0%
+2025-10-30 11:05:23 - Eyes closed for 1.21s, PERCLOS: 0.0%
+2025-10-30 11:05:28 - Eyes closed for 3.07s, PERCLOS: 57.8%
+2025-10-30 11:05:29 - WhatsApp alert sent (EAR=0.165, PERCLOS=53.3%, Events=3, Yawns=4)
+2025-10-30 19:17:29 - Eyes closed for 2.41s, PERCLOS: 0.0%
+2025-10-30 19:17:30 - WhatsApp alert sent (EAR=0.172, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-30 19:17:37 - Eyes closed for 1.74s, PERCLOS: 0.0%
+2025-10-30 19:17:38 - Eyes closed for 1.34s, PERCLOS: 0.0%
+2025-10-30 19:17:42 - WhatsApp alert sent (EAR=0.152, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-30 19:17:42 - Eyes closed for 2.40s, PERCLOS: 0.0%
+2025-10-30 19:17:52 - Eyes closed for 2.53s, PERCLOS: 36.1%
+2025-10-30 19:17:52 - WhatsApp alert sent (EAR=0.146, PERCLOS=36.7%, Events=3, Yawns=0)
+2025-10-30 19:18:03 - WhatsApp alert sent (EAR=0.178, PERCLOS=35.0%, Events=4, Yawns=0)
+2025-10-30 19:18:03 - Eyes closed for 2.81s, PERCLOS: 38.3%
+2025-10-30 19:18:13 - WhatsApp alert sent (EAR=0.171, PERCLOS=38.3%, Events=5, Yawns=0)
+2025-10-30 19:18:13 - Eyes closed for 2.81s, PERCLOS: 41.7%
+2025-10-30 19:18:24 - WhatsApp alert sent (EAR=0.159, PERCLOS=39.4%, Events=6, Yawns=0)
+2025-10-30 19:18:25 - Eyes closed for 2.94s, PERCLOS: 40.0%
+2025-10-30 19:18:34 - WhatsApp alert sent (EAR=0.153, PERCLOS=47.2%, Events=7, Yawns=0)
+2025-10-30 19:18:34 - Eyes closed for 2.94s, PERCLOS: 50.6%
+2025-10-30 19:18:49 - Eyes closed for 0.67s, PERCLOS: 33.3%
+2025-10-30 19:19:00 - Eyes closed for 2.54s, PERCLOS: 25.6%
+2025-10-30 19:19:00 - WhatsApp alert sent (EAR=0.173, PERCLOS=23.3%, Events=8, Yawns=1)
+2025-10-30 19:19:02 - Eyes closed for 0.54s, PERCLOS: 29.4%
+2025-10-30 19:19:03 - Eyes closed for 0.53s, PERCLOS: 32.8%
+2025-10-30 19:19:07 - Eyes closed for 0.53s, PERCLOS: 36.7%
+2025-10-30 19:19:10 - Eyes closed for 1.34s, PERCLOS: 40.6%
+2025-10-30 19:19:11 - Eyes closed for 1.07s, PERCLOS: 43.3%
+2025-10-30 19:19:13 - Eyes closed for 2.00s, PERCLOS: 48.3%
+2025-10-30 19:19:14 - WhatsApp alert sent (EAR=0.198, PERCLOS=48.3%, Events=9, Yawns=2)
+2025-10-30 19:19:16 - Eyes closed for 1.34s, PERCLOS: 51.1%
+2025-10-30 19:19:26 - Eyes closed for 2.40s, PERCLOS: 50.6%
+2025-10-30 19:19:26 - WhatsApp alert sent (EAR=0.189, PERCLOS=50.0%, Events=10, Yawns=5)
+2025-10-30 19:19:33 - WhatsApp alert sent (EAR=0.139, PERCLOS=50.6%, Events=11, Yawns=5)
+2025-10-30 19:19:36 - Eyes closed for 5.61s, PERCLOS: 52.8%
+2025-10-30 19:19:37 - Eyes closed for 0.80s, PERCLOS: 52.2%
+2025-10-30 19:19:39 - WhatsApp alert sent (EAR=0.184, PERCLOS=57.2%, Events=12, Yawns=5)
+2025-10-30 19:19:40 - Eyes closed for 2.94s, PERCLOS: 57.8%
+2025-10-30 19:19:42 - Eyes closed for 1.47s, PERCLOS: 62.8%
+2025-10-30 19:19:47 - WhatsApp alert sent (EAR=0.121, PERCLOS=67.8%, Events=13, Yawns=5)
+2025-10-30 19:19:51 - Eyes closed for 6.68s, PERCLOS: 76.1%
+2025-10-30 19:19:52 - Eyes closed for 0.67s, PERCLOS: 77.2%
+2025-10-30 19:19:53 - Eyes closed for 0.54s, PERCLOS: 81.1%
+2025-10-30 19:20:00 - WhatsApp alert sent (EAR=0.161, PERCLOS=68.3%, Events=14, Yawns=5)
+2025-10-30 19:20:01 - Eyes closed for 3.60s, PERCLOS: 68.9%
+2025-10-30 19:20:13 - Eyes closed for 2.14s, PERCLOS: 42.2%
+2025-10-30 19:20:14 - WhatsApp alert sent (EAR=0.200, PERCLOS=42.8%, Events=15, Yawns=6)
+2025-10-30 19:20:22 - Eyes closed for 0.67s, PERCLOS: 27.2%
+2025-10-30 19:20:25 - WhatsApp alert sent (EAR=0.106, PERCLOS=25.6%, Events=16, Yawns=6)
+2025-10-30 19:20:26 - Eyes closed for 2.67s, PERCLOS: 27.8%
+2025-10-30 19:20:37 - WhatsApp alert sent (EAR=0.169, PERCLOS=30.0%, Events=17, Yawns=7)
+2025-10-30 19:20:38 - Eyes closed for 3.47s, PERCLOS: 31.1%
+2025-10-30 19:20:41 - WhatsApp alert sent (EAR=0.126, PERCLOS=39.4%, Events=18, Yawns=8)
+2025-10-30 19:21:07 - Eyes closed for 28.73s, PERCLOS: 99.4%
+2025-10-30 19:21:18 - WhatsApp alert sent (EAR=0.128, PERCLOS=70.0%, Events=19, Yawns=8)
+2025-10-30 19:21:18 - Eyes closed for 2.80s, PERCLOS: 69.4%
+2025-10-30 19:21:19 - Eyes closed for 0.54s, PERCLOS: 66.7%
+2025-10-30 19:21:28 - Eyes closed for 2.80s, PERCLOS: 42.2%
+2025-10-30 19:21:29 - WhatsApp alert sent (EAR=0.048, PERCLOS=42.8%, Events=20, Yawns=8)
+2025-10-30 19:21:38 - WhatsApp alert sent (EAR=0.113, PERCLOS=37.2%, Events=21, Yawns=8)
+2025-10-30 19:21:38 - Eyes closed for 2.67s, PERCLOS: 40.0%
+2025-10-30 19:21:45 - WhatsApp alert sent (EAR=0.158, PERCLOS=32.2%, Events=22, Yawns=8)
+2025-10-30 19:21:45 - Eyes closed for 2.94s, PERCLOS: 36.1%
+2025-10-30 19:22:21 - Eyes closed for 2.01s, PERCLOS: 0.0%
+2025-10-30 19:22:22 - WhatsApp alert sent (EAR=0.154, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-30 19:22:27 - WhatsApp alert sent (EAR=0.151, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-30 19:22:27 - Eyes closed for 2.14s, PERCLOS: 0.0%
+2025-10-30 19:22:37 - WhatsApp alert sent (EAR=0.079, PERCLOS=0.0%, Events=3, Yawns=0)
+2025-10-30 19:22:37 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-30 19:22:39 - Eyes closed for 0.94s, PERCLOS: 0.0%
+2025-10-30 19:22:47 - WhatsApp alert sent (EAR=0.076, PERCLOS=32.8%, Events=4, Yawns=0)
+2025-10-30 19:22:47 - Eyes closed for 2.40s, PERCLOS: 36.1%
+2025-10-30 19:22:52 - Eyes closed for 2.54s, PERCLOS: 38.9%
+2025-10-30 19:22:52 - WhatsApp alert sent (EAR=0.192, PERCLOS=35.6%, Events=5, Yawns=0)
+2025-10-30 19:22:56 - Eyes closed for 0.80s, PERCLOS: 40.6%
+2025-10-30 19:22:58 - Eyes closed for 0.79s, PERCLOS: 43.9%
+2025-10-30 19:23:04 - WhatsApp alert sent (EAR=0.106, PERCLOS=40.0%, Events=6, Yawns=0)
+2025-10-30 19:23:05 - Eyes closed for 2.14s, PERCLOS: 40.6%
+2025-10-30 19:23:20 - Eyes closed for 2.14s, PERCLOS: 30.0%
+2025-10-30 19:23:20 - WhatsApp alert sent (EAR=0.116, PERCLOS=27.8%, Events=7, Yawns=0)
+2025-10-30 19:23:35 - Eyes closed for 0.67s, PERCLOS: 20.6%
+2025-10-30 19:23:36 - Eyes closed for 0.54s, PERCLOS: 22.2%
+2025-10-30 19:23:40 - WhatsApp alert sent (EAR=0.114, PERCLOS=29.4%, Events=8, Yawns=1)
+2025-10-30 19:23:41 - Eyes closed for 2.14s, PERCLOS: 31.1%
+2025-10-30 19:23:50 - WhatsApp alert sent (EAR=0.068, PERCLOS=28.3%, Events=9, Yawns=1)
+2025-10-30 19:23:50 - Eyes closed for 2.40s, PERCLOS: 31.7%
+2025-10-30 19:23:53 - Eyes closed for 0.80s, PERCLOS: 35.6%
+2025-10-30 19:23:58 - WhatsApp alert sent (EAR=0.166, PERCLOS=38.3%, Events=10, Yawns=1)
+2025-10-30 19:23:58 - Eyes closed for 2.81s, PERCLOS: 41.7%
+2025-10-30 19:24:13 - WhatsApp alert sent (EAR=0.135, PERCLOS=36.1%, Events=11, Yawns=1)
+2025-10-30 19:24:13 - Eyes closed for 2.81s, PERCLOS: 35.6%
+2025-10-30 19:24:16 - Eyes closed for 1.34s, PERCLOS: 36.7%
+2025-10-30 19:24:18 - Eyes closed for 0.93s, PERCLOS: 41.1%
+2025-10-30 19:24:20 - Eyes closed for 0.54s, PERCLOS: 41.7%
+2025-10-30 19:24:21 - Eyes closed for 0.67s, PERCLOS: 41.1%
+2025-10-30 19:25:50 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-30 19:25:51 - WhatsApp alert sent (EAR=0.146, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-10-30 19:26:13 - Eyes closed for 0.53s, PERCLOS: 0.0%
+2025-10-30 19:26:18 - WhatsApp alert sent (EAR=0.126, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-10-30 19:26:18 - Eyes closed for 2.27s, PERCLOS: 0.0%
+2025-10-30 19:26:27 - Eyes closed for 1.07s, PERCLOS: 20.6%
+2025-10-30 19:26:28 - Eyes closed for 0.67s, PERCLOS: 22.8%
+2025-10-30 19:26:30 - Eyes closed for 1.20s, PERCLOS: 27.8%
+2025-10-30 19:26:32 - Eyes closed for 1.87s, PERCLOS: 33.3%
+2025-10-30 19:26:32 - WhatsApp alert sent (EAR=0.174, PERCLOS=32.2%, Events=3, Yawns=0)
+2025-10-30 19:26:33 - Eyes closed for 0.80s, PERCLOS: 36.1%
+2025-10-30 19:26:37 - Eyes closed for 0.94s, PERCLOS: 38.9%
+2025-10-30 19:26:39 - WhatsApp alert sent (EAR=0.200, PERCLOS=43.9%, Events=4, Yawns=0)
+2025-10-30 19:26:40 - Eyes closed for 2.81s, PERCLOS: 48.9%
+2025-10-30 19:26:49 - Eyes closed for 2.27s, PERCLOS: 51.1%
+2025-10-30 19:26:49 - WhatsApp alert sent (EAR=0.156, PERCLOS=48.3%, Events=5, Yawns=0)
+2025-10-30 19:26:53 - WhatsApp alert sent (EAR=0.079, PERCLOS=54.4%, Events=6, Yawns=0)
+2025-10-30 19:26:54 - Eyes closed for 3.20s, PERCLOS: 55.0%
+2025-10-30 19:27:02 - Eyes closed for 0.54s, PERCLOS: 43.3%
+2025-10-30 19:27:02 - Eyes closed for 0.67s, PERCLOS: 42.8%
+2025-10-30 19:27:05 - Eyes closed for 2.40s, PERCLOS: 47.2%
+2025-10-30 19:27:05 - WhatsApp alert sent (EAR=0.188, PERCLOS=44.4%, Events=7, Yawns=0)
+2025-10-30 19:27:07 - Eyes closed for 0.67s, PERCLOS: 51.1%
+2025-10-30 19:27:33 - Eyes closed for 6.14s, PERCLOS: 47.2%
+2025-10-30 19:27:40 - Eyes closed for 0.54s, PERCLOS: 45.0%
+2025-10-30 19:27:45 - Eyes closed for 3.74s, PERCLOS: 57.8%
+2025-10-30 19:27:51 - Eyes closed for 5.61s, PERCLOS: 73.3%
+2025-10-30 19:27:51 - Eyes closed for 0.53s, PERCLOS: 72.8%
+2025-10-30 19:28:05 - Eyes closed for 0.80s, PERCLOS: 53.3%
+2025-10-30 19:28:06 - Eyes closed for 0.80s, PERCLOS: 53.3%
+2025-10-30 19:28:07 - Eyes closed for 0.67s, PERCLOS: 52.8%
+2025-10-30 19:28:09 - Eyes closed for 1.87s, PERCLOS: 51.7%
+2025-10-30 19:28:18 - Eyes closed for 8.42s, PERCLOS: 52.8%
+2025-10-30 19:28:24 - Eyes closed for 4.80s, PERCLOS: 52.8%
+2025-10-30 19:28:28 - Eyes closed for 2.00s, PERCLOS: 52.8%
+2025-10-30 19:28:38 - Eyes closed for 8.16s, PERCLOS: 62.2%
+2025-10-30 19:28:39 - Eyes closed for 0.53s, PERCLOS: 63.3%
+2025-11-18 15:32:12 - Eyes closed for 7.26s, PERCLOS: 0.0%
+2025-11-18 15:32:16 - Eyes closed for 2.01s, PERCLOS: 0.0%
+2025-11-18 15:32:16 - WhatsApp alert sent (EAR=0.090, PERCLOS=0.0%, Events=1, Yawns=0)
+2025-11-18 15:32:19 - WhatsApp alert sent (EAR=0.065, PERCLOS=0.0%, Events=2, Yawns=0)
+2025-11-18 15:32:20 - Eyes closed for 2.67s, PERCLOS: 0.0%
+2025-11-18 15:32:20 - Eyes closed for 0.54s, PERCLOS: 0.0%
+2025-11-18 15:32:27 - Eyes closed for 1.48s, PERCLOS: 0.0%

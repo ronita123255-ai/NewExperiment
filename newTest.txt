@@ -3,6 +3,7 @@ import numpy as np
 import os
 import threading
 import time
+import argparse
 from datetime import datetime
 from collections import deque
 import platform
@@ -71,8 +72,13 @@ USB_PORT = 'COM3'
 USB_BAUD_RATE = 9600
 
 # WhatsApp Configuration
-TWILIO_ACCOUNT_SID = 'REDACTED'
-TWILIO_AUTH_TOKEN = 'REDACTED'
+import os
+
+# It's safer to load Twilio credentials from environment variables so secrets
+# are not stored in the repository. Set these in your shell or in a `.env`
+# file loaded by your runtime environment.
+TWILIO_ACCOUNT_SID = os.getenv('TWILIO_ACCOUNT_SID', 'REDACTED')
+TWILIO_AUTH_TOKEN = os.getenv('TWILIO_AUTH_TOKEN', 'REDACTED')
 TWILIO_WHATSAPP_FROM = 'whatsapp:+1XXXXXXXXXX'
 DRIVER_WHATSAPP_NUMBER = 'whatsapp:+91XXXXXXXXX'
 WHATSAPP_COOLDOWN_SECONDS = 120
@@ -278,7 +284,7 @@ class WhatsAppAlertSystem:
                 if session_duration is not None:
                     stats_text += f"- Session duration: {session_duration}\n"
 
-            alert_message = f"""🚨🚨🚨 *DRIVER IS SLEEPING* 🚨🚨🚨
+            alert_message = f"""🚨🚨🚨 *Baba Bachao!!! Driver ঘুমাচ্ছে* 🚨🚨🚨
 
 ⚠️ *CRITICAL ALERT* ⚠️
 
@@ -287,9 +293,9 @@ class WhatsAppAlertSystem:
 📊 *Drowsiness Level (PERCLOS):* {perclos:.1f}%{stats_text}
 
 ⛔ *IMMEDIATE ACTION REQUIRED!*
-The driver is showing signs of sleep. Check on them NOW and ensure they pull over safely.
+Driver কাকু কে গাড়ি থামাতে বলো...Chokhe mukhe ektu jol diye, কোথাও একটা দাঁড়িয়ে চা খেয়ে নিতে bolo...বাবা Nahole ami more jabo 😫😖😭😞 Baba আমাকে বাঁচাও please 🥺🥺🥺
 
-🚗 Stay Safe! 🚗"""
+😫 Baba Tumi Kothay 😫"""
 
             print(f"   📤 Sending WhatsApp message...")
             # Prefer SDK if available, otherwise use REST fallback
@@ -514,7 +520,7 @@ def show_alert_popup():
             root.destroy()
 
 
-def main():
+def main(headless=False):
     session_start = datetime.now()
     
     print("\n" + "="*70)
@@ -751,10 +757,14 @@ def main():
                 cv2.putText(frame, "ALERT!", (w-135, 35),
                            cv2.FONT_HERSHEY_SIMPLEX, 0.8, (255, 255, 255), 2)
             
-            cv2.imshow("Driver Drowsiness Detection System", frame)
-            
-            if cv2.waitKey(1) & 0xFF == ord('q'):
-                break
+            if not headless:
+                cv2.imshow("Driver Drowsiness Detection System", frame)
+                if cv2.waitKey(1) & 0xFF == ord('q'):
+                    break
+            else:
+                # headless: don't block on GUI calls; allow external stop
+                if False:
+                    break
     
     except KeyboardInterrupt:
         print('\n[EXIT] Interrupted by user')
@@ -782,5 +792,17 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--headless', action='store_true', help='Run without opening GUI windows')
+    args = parser.parse_args()
+    # Auto-detect headless if DISPLAY is not set in the environment
+    env_headless = False
+    try:
+        import os
+        if not os.environ.get('DISPLAY'):
+            env_headless = True
+    except Exception:
+        env_headless = True
+
+    main(headless=(args.headless or env_headless))
 
